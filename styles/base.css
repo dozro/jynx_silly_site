@@ -39,6 +39,17 @@ a {
     font-family: 'Akaya Telivigala', display;
 }
 
+#buttonspace {
+    display: flex;
+    flex-direction:  row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    img {
+        max-width: 50px;
+        flex: 1 1 80px;
+    }
+}
+
 a:hover {
     color: #FFD6D6;
     text-decoration-color: #3D1D1D;
