@@ -44,19 +44,20 @@ a {
     font-family: 'Akaya Telivigala', display;
 }
 
-#buttonspace {
+.buttonspace {
     display: flex;
     flex-direction:  row;
     flex-wrap: wrap;
     align-content: flex-start;
-    img {
-        height: 31px;
-        width: 88px;
-        max-width: 88px;
-        max-height: 31px;
-    }
+    padding-bottom: 25px;
 }
-#buttonspace > * {
+.buttonImg {
+    height: 31px;
+    width: 88px;
+    max-width: 88px;
+    max-height: 31px;
+}
+.buttonspace > * {
     flex: 1 1 80px;
 }
 
