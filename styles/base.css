@@ -1,0 +1,59 @@
+/*
+ * base style for Jynx's Silly Site
+ * Copyright 2026 by Rye
+ */
+
+@import url(https://fonts.bunny.net/css?family=akaya-telivigala:400|amaranth:400,400i,700,700i);
+
+body {
+    background-image: url("../genderfluid.svg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-color: black;
+}
+
+h1 {
+    font-family: 'Akaya Telivigala', display;
+}
+
+.overlay-box {
+    max-width: 600px;
+    margin: 10vh auto;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(4px);
+    color: aliceblue;
+}
+
+a {
+    color: #DCA1A1;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1.5px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease, transform 0.1s ease;
+}
+
+a:hover {
+    color: #FFD6D6;
+    text-decoration-color: #3D1D1D;
+}
+
+a:active {
+    color: #3D1D1D;
+}
+
+a:focus-visible {
+    outline: 2px solid #FFD6D6;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+footer {
+    font-size: smaller;
+    padding-top: 75px;
+    font-family: 'Amaranth', sans-serif;
+}
