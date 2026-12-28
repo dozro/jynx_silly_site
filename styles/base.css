@@ -57,8 +57,9 @@ a {
     max-width: 88px;
     max-height: 31px;
 }
-.buttonspace > * {
-    flex: 1 1 80px;
+#mainButtonSpace > *,
+#otherButtonSpace > * {
+    flex: 0 0 88px; 
 }
 
 a:hover {
