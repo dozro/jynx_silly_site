@@ -3,7 +3,7 @@
  * Copyright 2026 by Rye
  */
 
-@import url(https://fonts.bunny.net/css?family=akaya-telivigala:400|amaranth:400,400i,700,700i);
+@import url(https://fonts.bunny.net/css?family=akaya-kanadaka:400|akaya-telivigala:400|akronim:400|amaranth:400,400i,700,700i|bangers:400);
 
 body {
     background-image: url("../genderfluid.svg");
@@ -27,6 +27,7 @@ h1 {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
     backdrop-filter: blur(4px);
     color: aliceblue;
+    font-family: 'Akaya Kanadaka', display;
 }
 
 a {
@@ -35,6 +36,7 @@ a {
     text-underline-offset: 3px;
     text-decoration-thickness: 1.5px;
     transition: color 0.15s ease, text-decoration-color 0.15s ease, transform 0.1s ease;
+    font-family: 'Akaya Telivigala', display;
 }
 
 a:hover {
