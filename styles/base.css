@@ -45,9 +45,14 @@ a {
     flex-wrap: wrap;
     align-content: flex-start;
     img {
-        max-width: 50px;
-        flex: 1 1 80px;
+        height: 31px;
+        width: 88px;
+        max-width: 88px;
+        max-height: 31px;
     }
+}
+#buttonspace > * {
+    flex: 1 1 80px;
 }
 
 a:hover {
